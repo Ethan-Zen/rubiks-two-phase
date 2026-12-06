@@ -464,7 +464,7 @@ for (let f = 0; f < 6; f++) MOVE_TOKENS.push(FACES[f], FACES[f] + '2', FACES[f] 
 function main() {
   const IN = process.env.MAKEFUN_INPUT_DIR ?? '/input';
   const OUT = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-  const NODES = Number(process.env.MF_NODES ?? 12000000);
+  const NODES = Number(process.env.MF_NODES ?? 9000000);
   const started = Date.now();
   const T = buildTables();
   const built = Date.now() - started;
